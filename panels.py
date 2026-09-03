@@ -27,8 +27,7 @@ import handlers_connection as h
 
 def _settings_button() -> ui.UINode:
     return ui.Button(
-        "App settings", variant="secondary", size="sm", full_width=True,
-        icon="settings", on_click=ui.Call("__panel__quickbooks_settings"),
+        "App settings", variant="secondary", size="sm", icon="settings", on_click=ui.Call("__panel__quickbooks_settings"),
     )
 
 
@@ -93,8 +92,7 @@ async def quickbooks_connect_panel(ctx, **kwargs) -> object:
         ui.Divider(),
         _connect_section(),
         ui.Divider(),
-        ui.Button("View cash position", variant="primary", size="sm", full_width=True,
-                  icon="Landmark", on_click=ui.Call("__panel__quickbooks_center")),
+        ui.Button("View cash position", variant="primary", size="sm", icon="Landmark", on_click=ui.Call("__panel__quickbooks_center")),
         ui.Divider(),
         _settings_button(),
     ])
